@@ -10,22 +10,42 @@ layout: title
 
 # Tokyo Python
 
-### Good Vibes
+### Airflow, Magpie, Around the World in 80 _Dags_
 
 ---
 
-#### Thanks to
+## Live Translation
+
+<br />
+
+日本語のリアルタイムの字幕翻訳
+
+https://nihongo.tokyopython.com
+
+<br />
+
+翻訳を使えるようにするために、時間と労力をかけてくれたKandelさん、本当にありがとうございます！
+
+<img
+    class="absolute bottom-20 left-100 w-40 rounded-lg opacity-95"
+    src="/QR-translation-app.png"
+    alt=""
+/>
+
+---
+
+## Thanks to
 
 <br />
 
 <img
-    class="mx-auto w-4/5"
+    class="mx-auto w-4/5 rounded-sm"
     src="/le_wagon.webp"
 />
 
 ---
 
-#### And, thanks to
+## And, thanks to
 
 <br />
 
@@ -34,6 +54,8 @@ layout: title
     src="/TokyoDev.jpg"
 />
 
+<br />
+<br />
 <br />
 
 <img
@@ -50,13 +72,13 @@ layout: title
 Tokyo Python is a vibrant, English speaking community Tokyo Pythonistas of all levels of experience, fields, and backgrounds.
 
 - Website: https://tokyopython.org
-- Discord: https://discord.gg/jwkuCtEsM
+- Discord: https://discord.gg/3tXWYMzbR
 - Meetup.com: https://www.meetup.com/tokyopython
 - LinkedIn Page: https://www.linkedin.com/company/tokyo-python/
 
 <img
     class="absolute bottom-20 right-20 w-40 opacity-95"
-    src="/QR-discord.png"
+    src="/QR-Discord.png"
     alt=""
 />
 
@@ -68,9 +90,9 @@ Tokyo Python is a vibrant, English speaking community Tokyo Pythonistas of all l
 
 #### 7:00 - 🤗 Open
 
-#### 7:15 - 🎤 Building Startup Hero with Pyxel and AI (Eugene Kim)
+#### 7:15 - 🎤 Apache Airflow Introduction (Wei Lee)
 
-#### 7:50 - 🎤 Marimo: A Next-Generation Python Notebook, with Claude Code (Tokuro Hata)
+#### 7:40 - 🎤 Intention Is _Almost_ All You Need, Intuition Comes Next (Jarek Potiuk)
 
 #### 8:30 - 🤝 Networking
 
@@ -78,15 +100,18 @@ Tokyo Python is a vibrant, English speaking community Tokyo Pythonistas of all l
 
 <br />
 
-Tonight we'll be trialling Prashant's translation service app.
-
-- **URL:** https://nihongo.tokyopython.com
-
 <img
-    class="absolute bottom-20 right-20 w-40 rounded-lg opacity-95"
-    src="/QR-translation-app.png"
+    class="absolute top-10 right-20 w-30 rounded-full opacity-95 shadow-md"
+    src="/Wei.webp"
     alt=""
 />
+
+<img
+    class="absolute bottom-20 right-20 w-30 rounded-full opacity-95 shadow-md"
+    src="/Jarek.webp"
+    alt=""
+/>
+
 ---
 
 ## Code of Conduct
@@ -130,22 +155,22 @@ If you experience or witness any behavior that violates this code, please inform
 
 ---
 
-## With Airflow and Magpie - Round the World in 80 Dags
+## December Code Challenge: Code Golf
 
-**When:** Monday, November 16th
+**When:** Thursday, December 17th
 
 **Where:** Le Wagon, Meguro
 
-**Link:** https://www.meetup.com/tokyopython/events/317056429
+**Link:** https://www.meetup.com/tokyopython/events/317433792/
 
 <img
-    class="absolute bottom-20 right-30 w-1/3 rounded-lg opacity-95"
-    src="/airflow_meetup.webp"
-    alt="Pomotional Image for Jarek Potiuk's Airflow Meetup"
+    class="absolute bottom-20 right-30 w-1/2 rounded-lg opacity-95 z--1"
+    src="/next_meetup.png"
+    alt="Pomotional Image for the next meet-up event"
 />
 
 <img
     class="absolute bottom-20 left-10 w-40 rounded-lg opacity-95"
-    src="/QR_airflow_meetup.png"
+    src="/QR_next_meetup.png"
     alt="QR code for the Airflow Meetup"
 />
