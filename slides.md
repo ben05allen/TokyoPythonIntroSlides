@@ -13,7 +13,6 @@ layout: title
 ### `code golf`
 
 ---
-
 disabled: true
 ---
 
@@ -72,7 +71,7 @@ https://nihongo.tokyopython.com
 
 #### Established in 2017 by William Touzalin
 
-Tokyo Python is a vibrant, English speaking community Tokyo Pythonistas of all levels of experience, fields, and backgrounds.
+Tokyo Python is a community for English speaking Pythonistas of all levels of experience, fields, and backgrounds.
 
 - Website: https://tokyopython.org
 - Discord: https://discord.gg/3tXWYMzbR
@@ -172,7 +171,6 @@ def f(n):return sum(range(1,n+1))
 </v-click>
 
 ---
-
 disabled: true
 ---
 
