@@ -37,7 +37,7 @@ https://nihongo.tokyopython.com
 
 ---
 
-## Thanks to
+## Thanks to Le Wagon!
 
 <br />
 
@@ -48,7 +48,7 @@ https://nihongo.tokyopython.com
 
 ---
 
-## And, thanks to
+## And, thanks to our sponsors
 
 <br />
 
@@ -145,10 +145,14 @@ def f(n):
 def f(n):return sum(range(1,n+1))
 ```
 
-<div class="text-right text-[#f12e24]">
-
-_Forget everything you've been told about PEP 8_
-
+<div class="absolute left-70 bottom-55 rotate-[-12deg]">
+  <div class="border-4 border-red-500 rounded-md p-1 opacity-85 shadow-md">
+    <div class="border border-red-500 px-4 py-2
+                text-red-600 text-4xl font-black
+                font-mono tracking-widest">
+      FORGET PEP8
+    </div>
+  </div>
 </div>
 
 </v-click>
@@ -156,6 +160,8 @@ _Forget everything you've been told about PEP 8_
 <v-click>
 
 <div class="text-center text-xl">
+
+<br />
 
 **url**: https://golf.tokyopython.com
 
