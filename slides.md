@@ -10,8 +10,11 @@ layout: title
 
 # Tokyo Python
 
-### Airflow, Magpie, Around the World in 80 _Dags_
+### `code golf`
 
+---
+
+disabled: true
 ---
 
 ## Live Translation
@@ -88,29 +91,13 @@ Tokyo Python is a vibrant, English speaking community Tokyo Pythonistas of all l
 
 <br />
 
-#### 7:00 - 🤗 Open
+#### 7:00 - 👋 Introductions
 
-#### 7:15 - 🎤 Apache Airflow Introduction (Wei Lee)
+#### 7:15 - ⛳ Code Golf
 
-#### 7:40 - 🎤 Intention Is _Almost_ All You Need, Intuition Comes Next (Jarek Potiuk)
-
-#### 8:30 - 🤝 Networking
+#### 8:40 - 🧑‍💻 Networking
 
 #### 9:00 - 🙏 Close
-
-<br />
-
-<img
-    class="absolute top-10 right-20 w-30 rounded-full opacity-95 shadow-md"
-    src="/Wei.webp"
-    alt=""
-/>
-
-<img
-    class="absolute bottom-20 right-20 w-30 rounded-full opacity-95 shadow-md"
-    src="/Jarek.webp"
-    alt=""
-/>
 
 ---
 
@@ -120,15 +107,67 @@ Our meetup is dedicated to providing a harassment-free and welcoming experience 
 
 Please help us create a positive environment by:
 
-- **Being <span class="text-red">Respectful</span>**: Treat all attendees, speakers, and organizers with courtesy and consideration.
-- **Being <span class="test-red">Inclusive</span>**: Welcome and be kind to everyone, regardless of their background, experience level, or identity.
-- **<span class="text-red">Communicating Thoughtfully</span>**: Use welcoming and inclusive language. Be mindful of differing viewpoints.
-- **<span class="text-red">Avoiding Harassment</span>**: Harassment in any form will not be tolerated. This includes offensive comments, discrimination, intimidation, or unwelcome attention.
+- **Being <span class="text-[#f12e24]">Respectful</span>**: Treat all attendees, speakers, and organizers with courtesy and consideration.
+- **Being <span class="test-[#f12e24]">Inclusive</span>**: Welcome and be kind to everyone, regardless of their background, experience level, or identity.
+- **<span class="text-[#f12e24]">Communicating Thoughtfully</span>**: Use welcoming and inclusive language. Be mindful of differing viewpoints.
+- **<span class="text-[#f12e24]">Avoiding Harassment</span>**: Harassment in any form will not be tolerated. This includes offensive comments, discrimination, intimidation, or unwelcome attention.
 
 If you experience or witness any behavior that violates this code, please inform an organiser immediately.
 
 **We reserve the right to take appropriate action, including expulsion from the meetup, in response to any violations.**
 
+---
+
+layout: default
+---
+
+## What is Code Golf? ⛳
+
+Solve programming challenges in as few bytes of Python as possible.
+
+Just like golf, **the lowest score wins!**
+
+Unanswered questioned score 1000 bytes, correctly answered questions are capped at 999 bytes.
+
+##### Write a function `f` that returns the sum of the integers from 1 to n.
+
+```python
+def f(n):
+    total = 0
+    for i in range(1, n + 1):
+        total += i
+    return total
+```
+
+<v-click>
+
+```python
+def f(n):return sum(range(1,n+1))
+```
+
+<div class="text-right text-[#f12e24]">
+
+_Forget everything you've been told about PEP 8_
+
+</div>
+
+</v-click>
+
+<v-click>
+
+<div class="text-center text-xl">
+
+**url**: https://golf.tokyopython.com
+
+**passcode**: <span class="text-[#f12e24]">touzalin-2017</span>
+
+</div>
+
+</v-click>
+
+---
+
+disabled: true
 ---
 
 ## PyCon mini Tokyo with PythonAsia
@@ -151,26 +190,4 @@ If you experience or witness any behavior that violates this code, please inform
     class="absolute bottom-20 right-20 w-40 rounded-lg opacity-95"
     src="/QR-pycon-mini.png"
     alt="QR code for PyCon mini Tokyo with PythonAsia"
-/>
-
----
-
-## December Code Challenge: Code Golf
-
-**When:** Thursday, December 17th
-
-**Where:** Le Wagon, Meguro
-
-**Link:** https://www.meetup.com/tokyopython/events/317433792/
-
-<img
-    class="absolute bottom-20 right-30 w-1/2 rounded-lg opacity-95 z--1"
-    src="/next_meetup.png"
-    alt="Pomotional Image for the next meet-up event"
-/>
-
-<img
-    class="absolute bottom-20 left-10 w-40 rounded-lg opacity-95"
-    src="/QR_next_meetup.png"
-    alt="QR code for the Airflow Meetup"
 />
