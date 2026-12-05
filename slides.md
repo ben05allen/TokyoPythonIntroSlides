@@ -97,6 +97,78 @@ def f(n):return sum(range(1,n+1))
 layout: default
 ---
 
+# Under the hood
+
+<div class="grid grid-cols-[1fr_2fr] gap-8 mt-5">
+<div class="flex flex-col gap-3">
+  <div class="border border-gray-500 rounded p-3 text-center">Browser</div>
+  <div class="text-center text-gray-400">↓ HTTPS</div>
+  <div class="border border-gray-500 rounded p-3 text-center">Caddy</div>
+  <div class="text-center text-gray-400">↓ HTTP</div>
+  <div class="border border-amber-400 rounded p-3 text-center">Waitress + Flask</div>
+  <div class="grid grid-cols-2 gap-2 text-center text-gray-400"><span>↓</span><span>↓</span></div>
+  <div class="grid grid-cols-2 gap-2">
+    <div class="border border-gray-500 rounded p-2 text-center">SQLite</div>
+    <div class="border border-green-400 rounded p-2 text-center">Docker</div>
+  </div>
+</div>
+<div>
+
+### A small Python web application
+
+- Python 3.13, Flask and Jinja templates
+- SQLite for accounts, submissions and scores
+- JSON for challenge definitions
+- TOML for community branding
+- uv for dependency management
+
+<div class="mt-6 text-green-300">Docker runs the submitted Python code.</div>
+
+</div>
+</div>
+
+---
+layout: default
+---
+
+# From submission to score
+
+<div class="grid grid-cols-4 gap-3 mt-6 text-center">
+  <div class="border border-amber-400 rounded p-3">1. Submit<br/><code>f(...)</code></div>
+  <div class="border border-gray-500 rounded p-3">2. Count<br/>UTF-8 bytes</div>
+  <div class="border border-green-400 rounded p-3">3. Judge<br/>Test cases</div>
+  <div class="border border-amber-400 rounded p-3">4. Update<br/>Best score</div>
+</div>
+
+<div class="grid grid-cols-2 gap-8 mt-8">
+<div>
+
+### The judge
+
+- Public example and hidden tests
+- Fresh Docker container for each case
+- Checks return value and type
+- All cases must pass
+
+</div>
+<div>
+
+### Execution isolation
+
+- Non-root execution
+- No network or host mounts
+- Read-only filesystem
+- Runtime and resource limits
+
+</div>
+</div>
+
+<div class="mt-4 text-amber-300">Only the shortest accepted solution counts towards your score.</div>
+
+---
+layout: default
+---
+
 # How to play
 
 - Join the game.
