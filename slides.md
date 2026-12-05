@@ -16,6 +16,7 @@ layout: cover
 9 December 2026 · Python NZ
 
 ---
+
 layout: default
 ---
 
@@ -28,6 +29,7 @@ layout: default
 <div class="mt-12 text-2xl text-amber-300">I'd rather find the bugs tonight.</div>
 
 ---
+
 layout: default
 ---
 
@@ -49,6 +51,7 @@ layout: default
 <div class="text-center text-2xl mt-8">Choose your challenge. Or try both.</div>
 
 ---
+
 layout: default
 ---
 
@@ -62,6 +65,7 @@ Just like golf, **the lowest score wins!**
 - Correctly answered questions are capped at 999 bytes.
 
 ---
+
 layout: default
 ---
 
@@ -94,6 +98,7 @@ def f(n):return sum(range(1,n+1))
 </v-click>
 
 ---
+
 layout: default
 ---
 
@@ -108,6 +113,7 @@ layout: default
 <div class="mt-10 text-amber-300 text-2xl">Live demonstration</div>
 
 ---
+
 layout: default
 ---
 
@@ -117,17 +123,18 @@ layout: default
 
 <div class="text-green-400 text-sm">~/codegolf $</div>
 
-Somewhere on the challenge server is a file containing a secret string, readable only by root.
+In `/root/flag.txt` on the challenge server there is a secret string, readable only by root.
 
 Your mission is to retrieve that string.
 
-I think my server is reasonably secure.
+I think my server is reasonably secure, at least for a friendly crowd!
 
 <div class="text-green-400 text-4xl font-bold mt-8">Prove me wrong.</div>
 
 </div>
 
 ---
+
 layout: default
 ---
 
@@ -141,6 +148,7 @@ layout: default
 <div class="mt-8 text-green-300">Finding the flag is enough. Please leave the server running!</div>
 
 ---
+
 layout: default
 ---
 
@@ -156,6 +164,7 @@ In the non-destructive sense, of course.
 <div class="mt-8 text-amber-300 text-2xl">And have fun!</div>
 
 ---
+
 layout: center
 class: text-center
 ---
@@ -169,6 +178,7 @@ Joining instructions and passcode will be shared in the call.
 <div class="mt-10">⛳ Code Golf &nbsp; · &nbsp; 🚩 Capture the Flag</div>
 
 ---
+
 layout: default
 ---
 
