@@ -1,134 +1,73 @@
 ---
-theme: tokyo-python
-title: Welcome to Tokyo Python
-class: text-center
+theme: default
+title: Code Golf – Beta Night
+colorSchema: dark
 transition: slide-left
-mdc: true
-duration: 5min
-layout: title
+duration: 10min
+layout: cover
 ---
 
-# Tokyo Python
+<div class="text-amber-300 text-xl font-mono">Tokyo Python × Python NZ</div>
 
-### `code golf`
+# Code Golf – Beta Night
 
----
-disabled: true
----
+### Short code. Secret flags. Real feedback.
 
-## Live Translation
-
-<br />
-
-日本語のリアルタイムの字幕翻訳
-
-https://nihongo.tokyopython.com
-
-<br />
-
-翻訳を使えるようにするために、時間と労力をかけてくれたKandelさん、本当にありがとうございます！
-
-<img
-    class="absolute bottom-20 left-100 w-40 rounded-lg opacity-95"
-    src="/QR-translation-app.png"
-    alt=""
-/>
+9 December 2026 · Python NZ
 
 ---
-
-## Thanks to Le Wagon!
-
-<br />
-
-<img
-    class="mx-auto w-4/5 rounded-sm"
-    src="/le_wagon.webp"
-/>
-
----
-
-## And, thanks to our sponsors
-
-<br />
-
-<img
-    class="mx-auto w-3/5"
-    src="/TokyoDev.jpg"
-/>
-
-<br />
-<br />
-<br />
-
-<img
-    class="mx-auto w-1/2"
-    src="/KaiMail.png"
-/>
-
----
-
-## About Tokyo Python
-
-#### Established in 2017 by William Touzalin
-
-Tokyo Python is a community for English speaking Pythonistas of all levels of experience, fields, and backgrounds.
-
-- Website: https://tokyopython.org
-- Discord: https://discord.gg/3tXWYMzbR
-- Meetup.com: https://www.meetup.com/tokyopython
-- LinkedIn Page: https://www.linkedin.com/company/tokyo-python/
-
-<img
-    class="absolute bottom-20 right-20 w-40 opacity-95"
-    src="/QR-Discord.png"
-    alt=""
-/>
-
----
-
-## Programme
-
-<br />
-
-#### 7:00 - 👋 Introductions
-
-#### 7:15 - ⛳ Code Golf
-
-#### 8:40 - 🧑‍💻 Networking
-
-#### 9:00 - 🙏 Close
-
----
-
-## Code of Conduct
-
-Our meetup is dedicated to providing a harassment-free and welcoming experience for everyone. We value community participation and want everyone to feel comfortable and respected.
-
-Please help us create a positive environment by:
-
-- **Being <span class="text-[#f12e24]">Respectful</span>**: Treat all attendees, speakers, and organizers with courtesy and consideration.
-- **Being <span class="test-[#f12e24]">Inclusive</span>**: Welcome and be kind to everyone, regardless of their background, experience level, or identity.
-- **<span class="text-[#f12e24]">Communicating Thoughtfully</span>**: Use welcoming and inclusive language. Be mindful of differing viewpoints.
-- **<span class="text-[#f12e24]">Avoiding Harassment</span>**: Harassment in any form will not be tolerated. This includes offensive comments, discrimination, intimidation, or unwelcome attention.
-
-If you experience or witness any behavior that violates this code, please inform an organiser immediately.
-
-**We reserve the right to take appropriate action, including expulsion from the meetup, in response to any violations.**
-
----
-
 layout: default
 ---
 
-## What is Code Golf? ⛳
+# A little background
+
+- I built a code golf application for a Tokyo Python meetup.
+- Tonight is an opportunity to try it out with the Python NZ community.
+- Thanks to everyone for helping me test it!
+
+<div class="mt-12 text-2xl text-amber-300">I'd rather find the bugs tonight.</div>
+
+---
+layout: default
+---
+
+# Two challenges. One evening.
+
+<div class="grid grid-cols-2 gap-6 mt-8">
+  <div class="border border-amber-400 rounded-lg p-6">
+    <h2 class="text-amber-300">⛳ Code Golf</h2>
+    <p>How little Python can you write?</p>
+    <p>Solve problems, shorten your code and climb the leaderboard.</p>
+  </div>
+  <div class="border border-green-400 rounded-lg p-6">
+    <h2 class="text-green-300">🚩 Capture the Flag</h2>
+    <p>How secure is my server?</p>
+    <p>Test the isolation and retrieve the secret flag.</p>
+  </div>
+</div>
+
+<div class="text-center text-2xl mt-8">Choose your challenge. Or try both.</div>
+
+---
+layout: default
+---
+
+# What is Code Golf? ⛳
 
 Solve programming challenges in as few bytes of Python as possible.
 
 Just like golf, **the lowest score wins!**
 
-Unanswered questioned score 1000 bytes, correctly answered questions are capped at 999 bytes.
+- Unanswered questions score 1,000 bytes.
+- Correctly answered questions are capped at 999 bytes.
 
-##### Write a function `f` that returns the sum of the integers from 1 to n.
+---
+layout: default
+---
+
+# Forget PEP8
+
+Write a function `f` that returns the sum of the integers from 1 to n.
 
 ```python
 def f(n):
@@ -144,11 +83,9 @@ def f(n):
 def f(n):return sum(range(1,n+1))
 ```
 
-<div class="absolute left-70 bottom-55 rotate-[-12deg]">
-  <div class="border-4 border-red-500 rounded-md p-1 opacity-85 shadow-md">
-    <div class="border border-red-500 px-4 py-2
-                text-red-600 text-4xl font-black
-                font-mono tracking-widest">
+<div class="absolute right-15 bottom-22 rotate-[-12deg]">
+  <div class="border-4 border-red-500 rounded-md p-1 opacity-90">
+    <div class="border border-red-500 px-4 py-2 text-red-500 text-4xl font-black font-mono tracking-widest">
       FORGET PEP8
     </div>
   </div>
@@ -156,42 +93,91 @@ def f(n):return sum(range(1,n+1))
 
 </v-click>
 
-<v-click>
+---
+layout: default
+---
 
-<div class="text-center text-xl">
+# How to play
 
-<br />
+- Join the game.
+- Choose a question.
+- Write a function that meets the requirements.
+- Submit your solution.
+- Try to make it shorter!
 
-**url**: https://golf.tokyopython.com
+<div class="mt-10 text-amber-300 text-2xl">Live demonstration</div>
 
-**passcode**: <span class="text-[#f12e24]">touzalin-2017</span>
+---
+layout: default
+---
+
+# Capture the Flag
+
+<div class="font-mono">
+
+<div class="text-green-400 text-sm">~/codegolf $</div>
+
+Somewhere on the challenge server is a file containing a secret string, readable only by root.
+
+Your mission is to retrieve that string.
+
+I think my server is reasonably secure.
+
+<div class="text-green-400 text-4xl font-bold mt-8">Prove me wrong.</div>
 
 </div>
 
-</v-click>
-
 ---
-disabled: true
+layout: default
 ---
 
-## PyCon mini Tokyo with PythonAsia
+# Rules of engagement
 
-**When:** December 12th
+- Test only the designated challenge server, through the code golf application.
+- No denial of service, destructive actions or disruption of other participants.
+- Do not access or disclose other participants' data or real credentials.
+- Report vulnerabilities and the flag privately to me.
 
-**Where:** GMO Internet Group, Shibuya
+<div class="mt-8 text-green-300">Finding the flag is enough. Please leave the server running!</div>
 
-**Link:** [https://pyconjp.connpass.com/event/404336](https://pyconjp.connpass.com/event/404336)
+---
+layout: default
+---
 
-<br />
+# Please break my app.
 
-<img
-    class="absolute bottom left-20 w-3/5 rounded-lg shadow-md"
-    src="/PyConJPmini.webp"
-    alt="Pomotional Image for PythonAsia 2026"
-/>
+In the non-destructive sense, of course.
 
-<img
-    class="absolute bottom-20 right-20 w-40 rounded-lg opacity-95"
-    src="/QR-pycon-mini.png"
-    alt="QR code for PyCon mini Tokyo with PythonAsia"
-/>
+- Try unusual inputs and edge cases.
+- Tell me what's confusing.
+- Report bugs, ideally with steps to reproduce them.
+- Suggest missing features.
+
+<div class="mt-8 text-amber-300 text-2xl">And have fun!</div>
+
+---
+layout: center
+class: text-center
+---
+
+# Let the games begin!
+
+<div class="text-3xl text-amber-300 mt-6">https://golf.tokyopython.com</div>
+
+Joining instructions and passcode will be shared in the call.
+
+<div class="mt-10">⛳ Code Golf &nbsp; · &nbsp; 🚩 Capture the Flag</div>
+
+---
+layout: default
+---
+
+# What did you think?
+
+- What worked well?
+- What didn't work?
+- Was the application intuitive?
+- What would make it better?
+- Did anyone find the flag?
+
+<div class="mt-10 text-2xl text-amber-300">Thanks for helping me test it!</div>
