@@ -65,7 +65,7 @@ Just like golf, **the lowest score wins!**
 layout: default
 ---
 
-# Forget PEP8
+# Code Golf Example
 
 Write a function `f` that returns the sum of the integers from 1 to n.
 
@@ -162,7 +162,7 @@ class: text-center
 
 # Let the games begin!
 
-<div class="text-3xl text-amber-300 mt-6">https://golf.tokyopython.com</div>
+<div class="text-3xl text-amber-300 mt-6">https://codegolf.online</div>
 
 Joining instructions and passcode will be shared in the call.
 
