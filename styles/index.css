@@ -1,0 +1,142 @@
+.slidev-layout {
+  --forest: #13251d;
+  --cream: #fff4dc;
+  --gold: #f3cb85;
+  --leaf: #abd3a3;
+  --petal: #ffaaa1;
+  --blossom: #dc554a;
+
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background: radial-gradient(ellipse at 92% 105%, #223b2c, var(--forest) 65%);
+  color: var(--cream);
+}
+
+.slidev-layout.default::before,
+.cover-copy::before {
+  content: "";
+  display: block;
+  width: 48px;
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--blossom) 65%, var(--gold) 65%);
+}
+
+.slidev-layout.default::before {
+  position: absolute;
+  top: 24px;
+  left: 56px;
+}
+
+.slidev-layout li::marker {
+  color: var(--gold);
+}
+
+.slidev-layout .text-gold {
+  color: var(--gold);
+}
+
+.slidev-layout .text-leaf {
+  color: var(--leaf);
+}
+
+.slidev-layout .text-petal {
+  color: var(--petal);
+}
+
+.slidev-layout .border-gold {
+  border-color: #98774d;
+}
+
+.slidev-layout .border-leaf {
+  border-color: #6c9268;
+}
+
+.slidev-layout .border-petal {
+  border-color: #b35d55;
+}
+
+.christmas-cover .cover-art {
+  position: absolute;
+  z-index: -1;
+  inset: 0 0 0 auto;
+  width: 50%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 55%;
+  mask-image: linear-gradient(90deg, transparent, black 26%);
+}
+
+.cover-copy::before {
+  margin-bottom: 22px;
+}
+
+.cover-hosts {
+  color: var(--gold);
+  font-family: ui-monospace, monospace;
+  font-size: 16px;
+  letter-spacing: 0.04em;
+}
+
+.christmas-cover h1,
+.christmas-kickoff h1,
+.christmas-closing h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-weight: 400;
+}
+
+.christmas-cover h1 {
+  margin: 14px 0 20px;
+  font-size: 78px;
+  line-height: 1;
+  letter-spacing: -0.045em;
+}
+
+.christmas-cover h1 span {
+  display: block;
+  margin-top: 6px;
+  color: var(--gold);
+  font-size: 0.72em;
+}
+
+.christmas-cover .cover-tagline {
+  margin: 0 0 24px;
+  opacity: 1;
+  font-size: 21px;
+}
+
+.christmas-cover .cover-date {
+  margin: 0;
+  color: #c3cfbe;
+  font-size: 16px;
+}
+
+.with-pohutukawa::after,
+.christmas-kickoff::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  right: 0;
+  bottom: 0;
+  width: 250px;
+  aspect-ratio: 3 / 2;
+  background: url("/pohutukawa-sprig.webp") center / contain no-repeat;
+  pointer-events: none;
+}
+
+.christmas-kickoff h1,
+.christmas-closing h1 {
+  font-size: 52px;
+  line-height: 1.08;
+}
+
+.christmas-kickoff::after {
+  width: 225px;
+}
+
+.christmas-closing::after {
+  right: 24px;
+  bottom: 20px;
+  width: 405px;
+}
