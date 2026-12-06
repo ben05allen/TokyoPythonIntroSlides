@@ -116,7 +116,6 @@ If you experience or witness any behavior that violates this code, please inform
 **We reserve the right to take appropriate action, including expulsion from the meetup, in response to any violations.**
 
 ---
-
 layout: default
 ---
 
@@ -144,9 +143,9 @@ def f(n):
 def f(n):return sum(range(1,n+1))
 ```
 
-<div class="absolute left-70 bottom-55 rotate-[-12deg]">
-  <div class="border-4 border-red-500 rounded-md p-1 opacity-85 shadow-md">
-    <div class="border border-red-500 px-4 py-2
+<div class="absolute left-70 bottom-53 rotate-[-12deg]">
+  <div class="border-4 border-red-500 rounded-lg p-1 opacity-85 shadow-md">
+    <div class="border border-red-500 rounded-sm px-4 py-2
                 text-red-600 text-4xl font-black
                 font-mono tracking-widest">
       FORGET PEP8
