@@ -14,9 +14,9 @@ class: christmas-cover
 
 <div class="cover-hosts">Tokyo Python × Python NZ</div>
 
-<h1>Code Golf <span>– Beta Night</span></h1>
+<h1>Code Golf <span>Beta Testers</span></h1>
 
-<p class="cover-tagline">Short code. Secret flags. Real feedback.</p>
+<p class="cover-tagline">Be as Curious as a Kākāpō.</p>
 
 <p class="cover-date">9 December 2026 · Python NZ</p>
 
@@ -29,32 +29,11 @@ class: with-pohutukawa
 
 # A little background
 
-- I built a code golf application for a Tokyo Python meetup.
-- Tonight is an opportunity to try it out with the Python NZ community.
+- After hearing the Christchurch meetup play it, I built a code golf app for a Tokyo Python meetup.
+- Tonight is an opportunity to try it out with the Python NZ online community.
 - Thanks to everyone for helping me test it!
 
-<div class="mt-12 text-2xl text-gold">I'd rather find the bugs tonight.</div>
-
----
-layout: default
----
-
-# Two challenges. One evening.
-
-<div class="grid grid-cols-2 gap-6 mt-8">
-  <div class="border border-gold rounded-lg p-6">
-    <h2 class="text-gold">⛳ Code Golf</h2>
-    <p>How little Python can you write?</p>
-    <p>Solve problems, shorten your code and climb the leaderboard.</p>
-  </div>
-  <div class="border border-petal rounded-lg p-6">
-    <h2 class="text-petal">🚩 Capture the Flag</h2>
-    <p>How secure is my server?</p>
-    <p>Test the isolation and retrieve the secret flag.</p>
-  </div>
-</div>
-
-<div class="text-center text-2xl mt-8">Choose your challenge. Or try both.</div>
+<div class="mt-12 text-2xl text-gold">Let's find the bugs tonight 🐞</div>
 
 ---
 layout: default
@@ -66,8 +45,10 @@ Solve programming challenges in as few bytes of Python as possible.
 
 Just like golf, **the lowest score wins!**
 
+- There are nine questions to answer.
 - Unanswered questions score 1,000 bytes.
 - Correctly answered questions are capped at 999 bytes.
+- Multiple attempts at each question are permitted.
 
 ---
 layout: default
@@ -77,6 +58,8 @@ layout: default
 
 Write a function `f` that returns the sum of the integers from 1 to n.
 
+### <span class="text-leaf">Solution 1</span>
+
 ```python
 def f(n):
     total = 0
@@ -85,11 +68,21 @@ def f(n):
     return total
 ```
 
+- 89 bytes.
+
+
 <v-click>
+
+<br />
+
+### <span class="text-leaf">Solution 2</span>
 
 ```python
 def f(n):return sum(range(1,n+1))
 ```
+
+- 33 bytes.
+- The shortest solution I know of is 19 bytes.
 
 <div class="absolute right-15 bottom-22 rotate-[-12deg]">
   <div class="border-4 border-red-500 rounded-md p-1 opacity-90">
@@ -130,7 +123,7 @@ layout: default
 - TOML for community branding
 - uv for dependency management
 
-<div class="mt-6 text-leaf">Docker runs the submitted Python code.</div>
+<div class="mt-6 text-leaf">Submitted Python code in an isolated Docker container.</div>
 
 </div>
 </div>
@@ -154,7 +147,7 @@ layout: default
 ### The judge
 
 - Public example and hidden tests
-- Fresh Docker container for each case
+- Fresh Docker container for each submission
 - Checks return value and type
 - All cases must pass
 
@@ -179,13 +172,33 @@ layout: default
 
 # How to play
 
-- Join the game.
+- Enter the competition pass phrase.
+- Create a login (please don't re-use passwords.)
 - Choose a question.
 - Write a function that meets the requirements.
 - Submit your solution.
 - Try to make it shorter!
 
-<div class="mt-10 text-gold text-2xl">Live demonstration</div>
+---
+layout: default
+---
+
+# Two challenges. One evening.
+
+<div class="grid grid-cols-2 gap-6 mt-8">
+  <div class="border border-gold rounded-lg p-6">
+    <h2 class="text-gold">⛳ Code Golf</h2>
+    <p>How little Python can you write?</p>
+    <p>Solve problems, shorten your code and climb the leaderboard.</p>
+  </div>
+  <div class="border border-petal rounded-lg p-6">
+    <h2 class="text-petal">🚩 Capture the Flag</h2>
+    <p>How secure is the server?</p>
+    <p>Test the isolation and retrieve the secret flag.</p>
+  </div>
+</div>
+
+<div class="text-center text-2xl mt-8">Choose your challenge. Or try both.</div>
 
 ---
 layout: default
@@ -197,13 +210,13 @@ layout: default
 
 <div class="text-leaf text-sm">~/codegolf $</div>
 
+*Any server should be reasonably secure, even for a friendly audience.*
+
 In `/root/flag.txt` on the challenge server there is a secret string, readable only by root.
 
 Your mission is to retrieve that string.
 
-I think my server is reasonably secure, at least for a friendly crowd!
-
-<div class="text-leaf text-4xl font-bold mt-8">Prove me wrong.</div>
+<div class="text-petal text-4xl font-bold mt-8">Can you hack it?</div>
 
 </div>
 
@@ -213,7 +226,7 @@ layout: default
 
 # Rules of engagement
 
-- Test only the designated challenge server, through the code golf application.
+- Test only the designated challenge server through the code golf application.
 - No denial of service, destructive actions or disruption of other participants.
 - Do not access or disclose other participants' data or real credentials.
 - Report vulnerabilities and the flag privately to me.
@@ -224,9 +237,9 @@ layout: default
 layout: default
 ---
 
-# Please break my app.
+# Please test my app.
 
-In the non-destructive sense, of course.
+Your mission is to put this app through its paces.
 
 - Try unusual inputs and edge cases.
 - Tell me what's confusing.
@@ -260,5 +273,6 @@ class: with-pohutukawa christmas-closing
 - Was the application intuitive?
 - What would make it better?
 - Did anyone find the flag?
+- Email me at `ben05allen@thundermail.com`.
 
-<div class="mt-10 text-2xl text-gold">Thanks for helping me test it!</div>
+<div class="mt-10 text-3xl text-gold">🎄 Meri Kirihimete!</div>
