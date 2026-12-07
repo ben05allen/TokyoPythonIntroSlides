@@ -16,7 +16,7 @@ class: christmas-cover
 
 <h1>Code Golf <span>Beta Testers</span></h1>
 
-<p class="cover-tagline">Be as Curious as a Kākāpō.</p>
+<p class="cover-tagline">Be as inquisitive as a kākāpō.</p>
 
 <p class="cover-date">9 December 2026 · Python NZ</p>
 
@@ -184,60 +184,6 @@ layout: default
 layout: default
 ---
 
-# Two challenges. One evening.
-
-<div class="grid grid-cols-2 gap-6 mt-8">
-  <div class="border border-gold rounded-lg p-6">
-    <h2 class="text-gold">⛳ Code Golf</h2>
-    <p>How little Python can you write?</p>
-    <p>Solve problems, shorten your code and climb the leaderboard.</p>
-  </div>
-  <div class="border border-petal rounded-lg p-6">
-    <h2 class="text-petal">🚩 Capture the Flag</h2>
-    <p>How secure is the server?</p>
-    <p>Test the isolation and retrieve the secret flag.</p>
-  </div>
-</div>
-
-<div class="text-center text-2xl mt-8">Choose your challenge. Or try both.</div>
-
----
-layout: default
----
-
-# Capture the Flag
-
-<div class="font-mono">
-
-<div class="text-leaf text-sm">~/codegolf $</div>
-
-*Any server should be reasonably secure, even for a friendly audience.*
-
-In `/root/flag.txt` on the challenge server there is a secret string, readable only by root.
-
-Your mission is to retrieve that string.
-
-<div class="text-petal text-4xl font-bold mt-8">Can you hack it?</div>
-
-</div>
-
----
-layout: default
----
-
-# Rules of engagement
-
-- Test only the designated challenge server through the code golf application.
-- No denial of service, destructive actions or disruption of other participants.
-- Do not access or disclose other participants' data or real credentials.
-- Report vulnerabilities and the flag privately to me.
-
-<div class="mt-8 text-leaf">Finding the flag is enough. Please leave the server running!</div>
-
----
-layout: default
----
-
 # Please test my app.
 
 Your mission is to put this app through its paces.
@@ -260,8 +206,6 @@ class: text-center christmas-kickoff
 
 Joining instructions and passcode will be shared in the call.
 
-<div class="mt-10">⛳ Code Golf &nbsp; · &nbsp; 🚩 Capture the Flag</div>
-
 ---
 layout: default
 class: with-pohutukawa christmas-closing
@@ -273,7 +217,6 @@ class: with-pohutukawa christmas-closing
 - What didn't work?
 - Was the application intuitive?
 - What would make it better?
-- Did anyone find the flag?
 - Email me at `ben05allen@thundermail.com`.
 
 <div class="mt-10 text-3xl text-gold">🎄 Meri Kirihimete!</div>
