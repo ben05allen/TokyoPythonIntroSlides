@@ -29,11 +29,11 @@ class: with-pohutukawa
 
 # A little background
 
-- After hearing the Christchurch meetup play it, I built a code golf app for a Tokyo Python meetup.
+- After hearing the Christchurch meetup playing code golf, I built a code golf app for Tokyo Python.
 - Tonight is an opportunity to try it out with the Python NZ online community.
 - Thanks to everyone for helping me test it!
 
-<div class="mt-12 text-2xl text-gold">Let's find the bugs tonight 🐞</div>
+<div class="mt-12 text-2xl text-gold">Let's find the bugs 🐞</div>
 
 ---
 layout: default
@@ -173,11 +173,12 @@ layout: default
 # How to play
 
 - Enter the competition pass phrase.
-- Create a login (please don't re-use passwords.)
+- Register as a new user (passwords are salted and hashed.)
 - Choose a question.
 - Write a function that meets the requirements.
 - Submit your solution.
-- Try to make it shorter!
+- Try to make it shorter.
+- Repeat until all questions are answered.
 
 ---
 layout: default
