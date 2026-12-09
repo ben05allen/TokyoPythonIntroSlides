@@ -16,7 +16,7 @@ class: christmas-cover
 
 <h1>Code Golf <span>Beta Testers</span></h1>
 
-<p class="cover-tagline">Be as inquisitive as a kākāpō.</p>
+<p class="cover-tagline italic">Be as inquisitive as a kākāpō.</p>
 
 <p class="cover-date">9 December 2026 · Python NZ</p>
 
@@ -29,8 +29,8 @@ class: with-pohutukawa
 
 # A little background
 
-- After hearing the Christchurch meetup playing code golf, I built a code golf app for Tokyo Python.
-- Tonight is an opportunity to try it out with the Python NZ online community.
+- Inspired bythe Christchurch meetup, I built a code golf app for Tokyo Python.
+- Tonight is an opportunity to test with the Python NZ online community.
 - Thanks to everyone for helping me test it!
 
 <div class="mt-12 text-2xl text-gold">Let's find the bugs 🐞</div>
@@ -217,6 +217,6 @@ class: with-pohutukawa christmas-closing
 - What didn't work?
 - Was the application intuitive?
 - What would make it better?
-- Email me at `ben05allen@thundermail.com`.
+- Email me at `ben.allen@thundermail.com`.
 
 <div class="mt-10 text-3xl text-gold">🎄 Meri Kirihimete!</div>
