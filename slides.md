@@ -193,6 +193,8 @@ Your mission is to put this app through its paces.
 - Report bugs, ideally with steps to reproduce them.
 - Suggest missing features.
 
+**This session will not be recorded.**
+
 <div class="mt-8 text-gold text-2xl">And have fun!</div>
 
 ---
@@ -204,7 +206,7 @@ class: text-center christmas-kickoff
 
 <div class="text-3xl text-gold mt-6">https://codegolf.online</div>
 
-Joining instructions and passcode will be shared in the call.
+<div class="text-2xl mt-6">Pass phrase: <span class="text-gold"></span></div>
 
 ---
 layout: default
