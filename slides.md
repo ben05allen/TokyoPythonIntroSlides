@@ -66,6 +66,8 @@ https://nihongo.tokyopython.com
 />
 
 ---
+disabled: true
+---
 
 ## About Tokyo Python
 
@@ -84,6 +86,8 @@ Tokyo Python is a community for English speaking Pythonistas of all levels of ex
     alt=""
 />
 
+---
+disabled: true
 ---
 
 ## Programme
