@@ -13,7 +13,6 @@ layout: title
 ### `code golf`
 
 ---
-
 disabled: true
 ---
 
@@ -37,7 +36,7 @@ https://nihongo.tokyopython.com
 
 ---
 
-## Thanks to
+## Thanks to Le Wagon!
 
 <br />
 
@@ -48,7 +47,7 @@ https://nihongo.tokyopython.com
 
 ---
 
-## And, thanks to
+## And, thanks to our sponsors
 
 <br />
 
@@ -67,12 +66,14 @@ https://nihongo.tokyopython.com
 />
 
 ---
+disabled: true
+---
 
 ## About Tokyo Python
 
 #### Established in 2017 by William Touzalin
 
-Tokyo Python is a vibrant, English speaking community Tokyo Pythonistas of all levels of experience, fields, and backgrounds.
+Tokyo Python is a community for English speaking Pythonistas of all levels of experience, fields, and backgrounds.
 
 - Website: https://tokyopython.org
 - Discord: https://discord.gg/3tXWYMzbR
@@ -85,6 +86,8 @@ Tokyo Python is a vibrant, English speaking community Tokyo Pythonistas of all l
     alt=""
 />
 
+---
+disabled: true
 ---
 
 ## Programme
@@ -117,7 +120,6 @@ If you experience or witness any behavior that violates this code, please inform
 **We reserve the right to take appropriate action, including expulsion from the meetup, in response to any violations.**
 
 ---
-
 layout: default
 ---
 
@@ -145,10 +147,14 @@ def f(n):
 def f(n):return sum(range(1,n+1))
 ```
 
-<div class="text-right text-[#f12e24]">
-
-_Forget everything you've been told about PEP 8_
-
+<div class="absolute left-70 bottom-53 rotate-[-12deg]">
+  <div class="border-4 border-red-500 rounded-lg p-1 opacity-85 shadow-md">
+    <div class="border border-red-500 rounded-sm px-4 py-2
+                text-red-600 text-4xl font-black
+                font-mono tracking-widest">
+      FORGET PEP8
+    </div>
+  </div>
 </div>
 
 </v-click>
@@ -156,6 +162,8 @@ _Forget everything you've been told about PEP 8_
 <v-click>
 
 <div class="text-center text-xl">
+
+<br />
 
 **url**: https://golf.tokyopython.com
 
@@ -166,7 +174,6 @@ _Forget everything you've been told about PEP 8_
 </v-click>
 
 ---
-
 disabled: true
 ---
 
